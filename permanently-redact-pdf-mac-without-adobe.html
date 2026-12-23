@@ -12,6 +12,9 @@
   <meta property="og:url" content="https://jonasstudio.app/permanently-redact-pdf-mac-without-adobe.html">
   <meta property="og:image" content="https://jonasstudio.app/og-banner.jpg">
   <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -21,37 +24,56 @@
         <img src="logo.png" alt="Jonas Studio">
         <span>Jonas Studio</span>
       </a>
-      <div class="nav-links">
-        <a href="index.html#apps">Mac Apps</a>
-        <a href="index.html#extensions">Browser Tools</a>
-        <a href="index.html#guides">Guides</a>
-        <a href="mailto:support@jonasstudio.app">Support</a>
+      <div class="nav-right">
+        <div class="nav-links">
+          <a href="index.html#apps">Mac apps</a>
+          <a href="index.html#extensions">Browser tools</a>
+          <a href="index.html#guides">Guides</a>
+          <a href="mailto:support@jonasstudio.app">Support</a>
+        </div>
+        <a class="nav-cta" href="index.html#apps">View tools</a>
       </div>
     </nav>
-    <article><div class="badge">macOS Privacy &amp; Security Guide</div>
-<h1>Why macOS Preview Black Boxes Leak Your SSN (And How to Truly Redact PDFs on Mac)</h1>
-<p>Every tax season, people "redact" W-2s, bank letters, leases, and exhibits in macOS Preview by drawing a black rectangle over their SSN or account number. In reality, a shape annotation only paints <em>on top</em> of the text.</p>
-<h2>Try the 5-Second Copy-Paste Proof Test</h2>
-<ol>
-  <li>Open any PDF where you covered text with a black rectangle in Preview or a basic PDF editor.</li>
-  <li>Press <code>Cmd + A</code> (Select All), then <code>Cmd + C</code> (Copy).</li>
-  <li>Paste into Apple Notes or TextEdit. <strong>Your "hidden" SSN, address, and account numbers appear completely intact.</strong></li>
-</ol>
-<h2>What True Offline PDF Redaction Requires</h2>
-<ul>
-  <li><strong>Physical pixel destruction:</strong> Rasterizing redacted pages at 300–400 DPI so the underlying text glyphs no longer exist in the output file.</li>
-  <li><strong>Hidden metadata &amp; annotation scrubbing:</strong> Stripping PDF Author, Title, Subject, XMP packets, comments, and form fields.</li>
-  <li><strong>Post-export verification from disk:</strong> Re-opening the saved PDF to check text layer, raw bytes, metadata, and an offline OCR re-read.</li>
-</ul>
-<p><strong>VeilPDF</strong> brings this workflow into a lightweight, 100% offline native macOS app—free forever for single-page PDFs (including a built-in synthetic tax form to test <code>Cmd+A</code> in 10 seconds), with a one-time Pro purchase for multi-page packets and batch folders.</p>
-<p><a class="btn" href="https://jonas0066.github.io/veilpdf/">Explore VeilPDF for Mac</a> <a class="btn sec" href="https://www.youtube.com/watch?v=IzHlQta-JEM">Watch 30s Demo</a></p></article>
+    <div class="mobile-nav" aria-label="Quick navigation">
+      <a href="index.html#apps">Mac apps</a>
+      <a href="index.html#extensions">Browser tools</a>
+      <a href="index.html#guides">Guides</a>
+      <a href="mailto:support@jonasstudio.app">Support</a>
+    </div>
+
+    <article>
+      <div class="article-top">
+        <a class="back-link" href="index.html#guides">← All guides</a>
+        <span class="article-kicker">macOS privacy &amp; security guide · 05</span>
+      </div>
+      <h1>Why macOS Preview black boxes leak your SSN (and how to truly redact PDFs on Mac)</h1>
+      <p>Every tax season, people redact W-2s, bank letters, leases, and exhibits in macOS Preview by drawing a black rectangle over their SSN or account number. In reality, a shape annotation only paints on top of the text.</p>
+      <h2>Try the 5-second copy-paste proof test</h2>
+      <ol>
+        <li>Open any PDF where you covered text with a black rectangle in Preview or a basic PDF editor.</li>
+        <li>Press <kbd>⌘A</kbd> (Select All), then <kbd>⌘C</kbd> (Copy).</li>
+        <li>Paste into Apple Notes or TextEdit. <strong>Your hidden SSN, address, and account numbers appear completely intact.</strong></li>
+      </ol>
+      <h2>What true offline PDF redaction requires</h2>
+      <ul>
+        <li><strong>Physical pixel destruction:</strong> Rasterizing redacted pages at 300–400 DPI so the underlying text glyphs no longer exist in the output file.</li>
+        <li><strong>Hidden metadata &amp; annotation scrubbing:</strong> Stripping PDF Author, Title, Subject, XMP packets, comments, and form fields.</li>
+        <li><strong>Post-export verification from disk:</strong> Re-opening the saved PDF to check the text layer, raw bytes, metadata, and an offline OCR re-read.</li>
+      </ul>
+      <p><strong>VeilPDF</strong> brings this workflow into a lightweight, 100% offline native macOS app—free forever for single-page PDFs (including a built-in synthetic tax form to test <kbd>⌘A</kbd> in 10 seconds), with a one-time $14.99 Pro purchase for multi-page packets and batch folders.</p>
+      <div class="article-cta">
+        <a class="btn-sm" href="https://jonas0066.github.io/veilpdf/">Explore VeilPDF for Mac</a>
+        <a class="btn-outline-sm" href="https://www.youtube.com/watch?v=IzHlQta-JEM">Watch 30s demo</a>
+      </div>
+    </article>
+
     <footer>
-      <div>© 2026 Jonas Studio · 100% Local-First Software · Zero Cloud Uploads</div>
-      <div>
-        <a href="privacy.html">Privacy</a> ·
-        <a href="terms.html">Terms</a> ·
-        <a href="https://x.com/JonasW0066">X</a> ·
-        <a href="https://www.youtube.com/channel/UC7dvlMh4bTkybPzZENnqaxA">YouTube</a> ·
+      <div>© 2026 Jonas Studio · Local-first software · Zero cloud uploads</div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="https://x.com/JonasW0066">X</a>
+        <a href="https://www.youtube.com/channel/UC7dvlMh4bTkybPzZENnqaxA">YouTube</a>
         <a href="mailto:support@jonasstudio.app">support@jonasstudio.app</a>
       </div>
     </footer>
